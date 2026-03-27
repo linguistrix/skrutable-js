@@ -21,3 +21,6 @@ npm-debug.log*
 # Environment
 .env
 .env.*
+
+incorrect_predictions.tsv
+meter_accuracy_results.json
