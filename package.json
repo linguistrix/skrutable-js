@@ -19,7 +19,8 @@
     "build": "rollup -c",
     "dev": "rollup -c -w",
     "build:extension:chrome": "node extension/build.cjs chrome",
-    "build:extension:firefox": "node extension/build.cjs firefox"
+    "build:extension:firefox": "node extension/build.cjs firefox",
+    "accuracy": "node tests/accuracy/calculate_meter_accuracy.js"
   },
   "keywords": [
     "sanskrit",
