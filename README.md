@@ -1,5 +1,13 @@
 # Skrutable JavaScript Library
 
+> [!IMPORTANT]
+> **This repository has moved and is no longer maintained.**
+>
+> - **Library:** [tylergneill/skrutable](https://github.com/tylergneill/skrutable/tree/main/js), under `js/`, published on npm as [skrutable-js](https://www.npmjs.com/package/skrutable-js)
+> - **Browser extension:** [tylergneill/skrutable_front_end](https://github.com/tylergneill/skrutable_front_end/tree/main/extension), under `extension/`
+>
+> Please open issues and pull requests there. The code here stops at version 2.1.3 plus a few later fixes, and the rest of this README describes that older version.
+
 A comprehensive JavaScript library for Sanskrit text processing, including transliteration, scansion, meter identification, and word splitting.
 
 ## Features
